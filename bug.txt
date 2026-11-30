@@ -1,0 +1,3 @@
+loggin with google and email verification
+contact submission dashboard api from front end 
+issue form per mail bhejni hai
